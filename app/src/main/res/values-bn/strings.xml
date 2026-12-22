@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketIDE</string>
+    <string name="tagline">যেকোনো জায়গায় কোড করুন।</string>
+    <string name="version_footer">v1.4.0 • গিটহাব আইডিই ও CI/CD</string>
+
+    <!-- Onboarding -->
+    <string name="skip">এড়িয়ে যান</string>
+    <string name="next">পরবর্তী</string>
+    <string name="get_started">শুরু করুন</string>
+    <string name="ob_title_1">চলতি পথে কোড ও পুশ</string>
+    <string name="ob_sub_1">সিনট্যাক্স হাইলাইটিং, অটো-কমপ্লিট এবং নেটিভ গিট ওয়ার্কফ্লো সহ ফোন থেকেই কোড এডিট করুন।</string>
+    <string name="ob_title_2">গিটহাব অ্যাকশনস চালু করুন</string>
+    <string name="ob_sub_2">ওয়ার্কফ্লো রান করুন, লাইভ বিল্ড লগ দেখুন এবং যেকোনো জায়গা থেকে এরর ধরুন।</string>
+    <string name="ob_title_3">এক ট্যাপেই APK ইনস্টল</string>
+    <string name="ob_sub_3">বিল্ড করা APK আর্টিফ্যাক্ট ডাউনলোড করুন এবং সরাসরি আপনার অ্যান্ড্রয়েড ফোনে ইনস্টল করুন।</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">স্বাগতম</string>
+    <string name="sign_in_subtitle">PocketIDE ব্যবহার করতে সাইন ইন করুন</string>
+    <string name="continue_github">GitHub দিয়ে চালিয়ে যান</string>
+    <string name="continue_google">Google দিয়ে চালিয়ে যান</string>
+    <string name="or_divider">অথবা</string>
+    <string name="use_pat_token">পার্সোনাল অ্যাক্সেস টোকেন দিয়ে সাইন ইন</string>
+    <string name="terms_notice">চালিয়ে যাওয়ার মাধ্যমে আপনি আমাদের শর্তাবলী ও গোপনীয়তা নীতিতে সম্মত হচ্ছেন।</string>
+
+    <!-- Nav -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_repos">রেপো</string>
+    <string name="nav_actions">অ্যাকশনস</string>
+    <string name="nav_more">আরও</string>
+
+    <!-- Home -->
+    <string name="good_morning">শুভ সকাল, %1$s</string>
+    <string name="home_bn_subtitle">স্বাগতম, %1$s</string>
+    <string name="quick_actions">কুইক অ্যাকশন</string>
+    <string name="new_repo">নতুন রেপো</string>
+    <string name="new_file">নতুন ফাইল</string>
+    <string name="recent_build">সাম্প্রতিক বিল্ড</string>
+    <string name="templates">টেমপ্লেট</string>
+    <string name="recent_repos">সাম্প্রতিক রেপো</string>
+    <string name="recent_builds">সাম্প্রতিক বিল্ডসমূহ</string>
+
+    <!-- Repos -->
+    <string name="search_repos">রেপোজিটরি খুঁজুন…</string>
+    <string name="filter_all">সব</string>
+    <string name="filter_public">পাবলিক</string>
+    <string name="filter_private">প্রাইভেট</string>
+    <string name="filter_starred">স্টার্ড</string>
+    <string name="tab_code">কোড</string>
+    <string name="tab_actions">অ্যাকশনস</string>
+    <string name="tab_issues">ইস্যু</string>
+    <string name="tab_prs">পিআর</string>
+    <string name="push_changes">পরিবর্তন পুশ করুন</string>
+    <string name="save">সেভ করুন</string>
+    <string name="cancel">বাতিল</string>
+
+    <!-- Actions & Logs -->
+    <string name="run_workflow">ওয়ার্কফ্লো রান করুন</string>
+    <string name="filter_running">চলমান</string>
+    <string name="filter_success">সফল</string>
+    <string name="filter_failed">ব্যর্থ</string>
+    <string name="rerun">পুনরায় রান</string>
+    <string name="view_full_log">সম্পূর্ণ লগ দেখুন</string>
+    <string name="download_apk">APK ডাউনলোড করুন</string>
+    <string name="auto_scroll">অটো-স্ক্রল</string>
+    <string name="status_success">সফল</string>
+    <string name="status_running">চলমান</string>
+    <string name="status_failed">ব্যর্থ</string>
+    <string name="status_pending">অপেক্ষমান</string>
+
+    <!-- Artifacts -->
+    <string name="build_artifacts">বিল্ড আর্টিফ্যাক্টস</string>
+    <string name="download">ডাউনলোড করুন</string>
+    <string name="install_apk">APK ইনস্টল করুন</string>
+    <string name="android_installer_prompt">অ্যান্ড্রয়েড ইনস্টলার প্রম্পট</string>
+
+    <!-- Issues & PRs -->
+    <string name="issues">ইস্যু</string>
+    <string name="new_issue">নতুন ইস্যু</string>
+    <string name="submit_issue">জমা দিন</string>
+    <string name="pull_requests">পুল রিকোয়েস্ট</string>
+    <string name="merge_pr">পুল রিকোয়েস্ট মার্জ করুন</string>
+    <string name="mergeable">মার্জযোগ্য</string>
+    <string name="conversation">কথোপকথন</string>
+    <string name="files_changed">পরিবর্তিত ফাইল</string>
+
+    <!-- Templates, Notify, Profile, Settings, Search -->
+    <string name="create_from_template">টেমপ্লেট থেকে তৈরি করুন</string>
+    <string name="use_template">টেমপ্লেট ব্যবহার করুন</string>
+    <string name="notifications">নোটিফিকেশন</string>
+    <string name="mark_all_read">সব পঠিত করুন</string>
+    <string name="profile">প্রোফাইল</string>
+    <string name="settings">সেটিংস</string>
+    <string name="search_hint">রেপো, ফাইল বা অ্যাকশন খুঁজুন…</string>
+    <string name="recent_searches">সাম্প্রতিক অনুসন্ধান</string>
+    <string name="live_results">লাইভ ফলাফল</string>
+    <string name="appearance">অ্যাপিয়ারেন্স</string>
+    <string name="theme">থিম</string>
+    <string name="accent">অ্যাকসেন্ট রঙ</string>
+    <string name="font_size">ফন্ট সাইজ</string>
+    <string name="amoled_toggle">AMOLED ট্রু ব্ল্যাক</string>
+    <string name="language">ভাষা</string>
+    <string name="editor">এডিটর</string>
+    <string name="word_wrap">ওয়ার্ড র‍্যাপ</string>
+    <string name="haptic_feedback">হ্যাপটিক ফিডব্যাক</string>
+    <string name="clear_cache">ক্যাশ মুছুন</string>
+    <string name="switch_account">অ্যাকাউন্ট পরিবর্তন</string>
+    <string name="logout">লগআউট</string>
+    <string name="rate_limit_error">GitHub API রেট লিমিট শেষ (403)। কিছুক্ষণ পর চেষ্টা করুন।</string>
+</resources>
