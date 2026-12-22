@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <application
+        android:name=".PocketIdeApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_logo_pocketide"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_logo_pocketide"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PocketIDE"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.PocketIDE">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.auth.OnboardingActivity" android:exported="false" />
+        <activity android:name=".ui.auth.LoginActivity" android:exported="false" />
+        <activity android:name=".ui.home.MainActivity" android:exported="false" />
+        <activity android:name=".ui.repo.RepoDetailActivity" android:exported="false" />
+        <activity
+            android:name=".ui.editor.EditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.actions.ActionRunDetailActivity" android:exported="false" />
+        <activity android:name=".ui.actions.LogViewerActivity" android:exported="false" />
+        <activity android:name=".ui.artifacts.ArtifactsActivity" android:exported="false" />
+        <activity android:name=".ui.issues.IssuesActivity" android:exported="false" />
+        <activity android:name=".ui.issues.NewIssueActivity" android:exported="false" />
+        <activity android:name=".ui.pr.PrListActivity" android:exported="false" />
+        <activity android:name=".ui.pr.PrDetailActivity" android:exported="false" />
+        <activity android:name=".ui.templates.TemplatesActivity" android:exported="false" />
+        <activity android:name=".ui.notify.NotificationsActivity" android:exported="false" />
+        <activity android:name=".ui.profile.ProfileActivity" android:exported="false" />
+        <activity android:name=".ui.settings.SettingsActivity" android:exported="false" />
+        <activity android:name=".ui.search.SearchActivity" android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+</manifest>
