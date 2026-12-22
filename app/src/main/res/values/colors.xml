@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Mode Tokens -->
+    <color name="bg_canvas">#FAFAFA</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_elevated">#F4F4F5</color>
+    <color name="border_subtle">#14000000</color>
+    <color name="border_focus">#806366F1</color>
+
+    <color name="text_primary">#18181B</color>
+    <color name="text_secondary">#52525B</color>
+    <color name="text_muted">#71717A</color>
+
+    <!-- Brand & Accents -->
+    <color name="accent_primary">#6366F1</color>
+    <color name="accent_primary_15">#266366F1</color>
+    <color name="accent_secondary">#22D3EE</color>
+    <color name="accent_secondary_15">#2622D3EE</color>
+    <color name="accent_violet">#8B5CF6</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_rose">#F43F5E</color>
+
+    <!-- Semantic -->
+    <color name="status_success">#22C55E</color>
+    <color name="status_success_bg">#2222C55E</color>
+    <color name="status_error">#EF4444</color>
+    <color name="status_error_bg">#22EF4444</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_warning_bg">#22F59E0B</color>
+    <color name="status_running">#22D3EE</color>
+    <color name="status_running_bg">#2222D3EE</color>
+
+    <!-- Diff & Logs -->
+    <color name="diff_add_bg">#2022C55E</color>
+    <color name="diff_del_bg">#20EF4444</color>
+    <color name="log_err_bg">#26EF4444</color>
+    <color name="log_warn_bg">#26F59E0B</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="amoled_black">#000000</color>
+</resources>
