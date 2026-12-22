@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketIDE</string>
+    <string name="tagline">Code anywhere.</string>
+    <string name="version_footer">v1.4.0 • GitHub IDE &amp; CI/CD</string>
+
+    <!-- Onboarding -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="ob_title_1">Code &amp; Push on the Go</string>
+    <string name="ob_sub_1">Edit code directly from your phone with syntax highlighting, auto-complete, and native Git workflow.</string>
+    <string name="ob_title_2">Trigger GitHub Actions</string>
+    <string name="ob_sub_2">Run workflows, monitor live build logs, and catch errors instantly from anywhere.</string>
+    <string name="ob_title_3">Install APKs in One Tap</string>
+    <string name="ob_sub_3">Download compiled APK artifacts and install them directly on your Android device.</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="sign_in_subtitle">Sign in to continue to PocketIDE</string>
+    <string name="continue_github">Continue with GitHub</string>
+    <string name="continue_google">Continue with Google</string>
+    <string name="or_divider">or</string>
+    <string name="use_pat_token">Sign in with Personal Access Token</string>
+    <string name="terms_notice">By continuing, you agree to our Terms of Service and Privacy Policy.</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_repos">Repos</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_more">More</string>
+
+    <!-- Home -->
+    <string name="good_morning">Good morning, %1$s</string>
+    <string name="home_bn_subtitle">শুভ সকাল, %1$s</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="new_repo">New Repo</string>
+    <string name="new_file">New File</string>
+    <string name="recent_build">Recent Build</string>
+    <string name="templates">Templates</string>
+    <string name="recent_repos">Recent repos</string>
+    <string name="recent_builds">Recent builds</string>
+
+    <!-- Repos -->
+    <string name="search_repos">Search repositories…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_public">Public</string>
+    <string name="filter_private">Private</string>
+    <string name="filter_starred">Starred</string>
+    <string name="tab_code">Code</string>
+    <string name="tab_actions">Actions</string>
+    <string name="tab_issues">Issues</string>
+    <string name="tab_prs">PRs</string>
+    <string name="push_changes">Push changes</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Actions & Logs -->
+    <string name="run_workflow">Run workflow</string>
+    <string name="filter_running">Running</string>
+    <string name="filter_success">Success</string>
+    <string name="filter_failed">Failed</string>
+    <string name="rerun">Re-run</string>
+    <string name="view_full_log">View full log</string>
+    <string name="download_apk">Download artifact (APK)</string>
+    <string name="auto_scroll">Auto-scroll</string>
+    <string name="status_success">Success</string>
+    <string name="status_running">Running</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_pending">Pending</string>
+
+    <!-- Artifacts -->
+    <string name="build_artifacts">Build Artifacts</string>
+    <string name="download">Download</string>
+    <string name="install_apk">Install APK</string>
+    <string name="android_installer_prompt">Android installer prompt</string>
+
+    <!-- Issues & PRs -->
+    <string name="issues">Issues</string>
+    <string name="new_issue">New Issue</string>
+    <string name="submit_issue">Submit Issue</string>
+    <string name="pull_requests">Pull Requests</string>
+    <string name="merge_pr">Merge Pull Request</string>
+    <string name="mergeable">Mergeable</string>
+    <string name="conversation">Conversation</string>
+    <string name="files_changed">Files changed</string>
+
+    <!-- Templates, Notify, Profile, Settings, Search -->
+    <string name="create_from_template">Create from Template</string>
+    <string name="use_template">Use template</string>
+    <string name="notifications">Notifications</string>
+    <string name="mark_all_read">Mark all read</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="search_hint">Search repo, file, or action…</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="live_results">Live Results</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme">Theme</string>
+    <string name="accent">Accent</string>
+    <string name="font_size">Font size</string>
+    <string name="amoled_toggle">AMOLED True Black</string>
+    <string name="language">Language</string>
+    <string name="editor">Editor</string>
+    <string name="word_wrap">Word wrap</string>
+    <string name="haptic_feedback">Haptic feedback</string>
+    <string name="clear_cache">Clear cache</string>
+    <string name="switch_account">Switch Account</string>
+    <string name="logout">Logout</string>
+    <string name="rate_limit_error">GitHub API rate limit reached (403). Try again later.</string>
+</resources>
