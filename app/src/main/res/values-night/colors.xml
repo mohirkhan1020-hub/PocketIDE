@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Exact Tokens -->
+    <color name="bg_canvas">#0A0A0B</color>
+    <color name="bg_surface">#111113</color>
+    <color name="bg_elevated">#18181B</color>
+    <color name="border_subtle">#0FFFFFFF</color>
+    <color name="border_focus">#806366F1</color>
+
+    <color name="text_primary">#F4F4F5</color>
+    <color name="text_secondary">#A1A1AA</color>
+    <color name="text_muted">#71717A</color>
+</resources>
